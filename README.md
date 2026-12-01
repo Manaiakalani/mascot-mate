@@ -1,14 +1,23 @@
-<div align="center">
-  <img src="docs/assets/logo.svg" alt="mascot-mate logo" width="96" />
-  <h1>mascot-mate</h1>
-  <p><strong>Embeddable mascot widget: Clippy, Ninja Cat, and Bob plus OpenAI streaming.</strong></p>
-  <p>
-    <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT license" /></a>
-    <a href="https://github.com/Manaiakalani/mascot-mate/actions/workflows/pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/Manaiakalani/mascot-mate/pages.yml?label=CI" alt="CI" /></a>
-  </p>
-  <p><a href="https://manaiakalani.github.io/mascot-mate">Live demo</a> · <a href="#what">What</a> · <a href="#quick-start">Quick start</a></p>
-  <img src="docs/assets/hero.gif" alt="mascot-mate widget greeting and swapping mascots" width="800" />
-</div>
+# mascot-mate
+
+<img src="docs/assets/hero.gif" alt="mascot-mate widget greeting and swapping mascots" width="800" />
+
+A tiny vanilla-TS widget that drops a fully animated mascot into the corner of any page. Visitors ask questions; answers stream from your own OpenAI-compatible proxy. Three swappable mascots: Clippy, Ninja Cat, and Bob.
+
+```html
+<script src="https://your-cdn.example/mascot.iife.js"
+        data-endpoint="https://your-proxy.example/api/ask"
+        data-mascot="clippy"
+        data-greeting="Hi! Ask me anything."
+        defer></script>
+```
+
+**[Live demo](https://manaiakalani.github.io/mascot-mate)** (sprite demo only: that build does not call a chat proxy)
+
+<p>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/Manaiakalani/mascot-mate" alt="MIT license" /></a>
+  <a href="https://github.com/Manaiakalani/mascot-mate/actions/workflows/pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/Manaiakalani/mascot-mate/pages.yml?label=CI" alt="CI" /></a>
+</p>
 
 ## What
 
