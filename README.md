@@ -1,6 +1,24 @@
-# mascot-mate
-
-<img src="docs/assets/hero.gif" alt="mascot-mate widget greeting and swapping mascots" width="800" />
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/logo.svg" />
+    <img src="docs/assets/logo-light.svg" alt="mascot-mate logo" width="96" />
+  </picture>
+  <h1>mascot-mate</h1>
+  <p><strong>A late-90s style desktop assistant for any web page.</strong></p>
+  <p>
+    <a href="LICENSE"><img src="https://img.shields.io/github/license/Manaiakalani/mascot-mate" alt="MIT license" /></a>
+    <a href="https://github.com/Manaiakalani/mascot-mate/actions/workflows/pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/Manaiakalani/mascot-mate/pages.yml?label=CI" alt="CI" /></a>
+  </p>
+  <p>
+    <a href="https://manaiakalani.github.io/mascot-mate">Live demo</a> &middot;
+    <a href="#quick-start">Quick start</a> &middot;
+    <a href="#embedding-on-any-site">Embedding</a> &middot;
+    <a href="#configuration">Configuration</a> &middot;
+    <a href="#adding-a-mascot">Adding a mascot</a> &middot;
+    <a href="#why-a-proxy">Why a proxy</a>
+  </p>
+  <img src="docs/assets/hero.gif" alt="mascot-mate widget greeting and swapping mascots" width="800" />
+</div>
 
 A tiny vanilla-TS widget that drops a fully animated mascot into the corner of any page. Visitors ask questions; answers stream from your own OpenAI-compatible proxy. Three swappable mascots: Clippy, Ninja Cat, and Bob.
 
@@ -13,11 +31,6 @@ A tiny vanilla-TS widget that drops a fully animated mascot into the corner of a
 ```
 
 **[Live demo](https://manaiakalani.github.io/mascot-mate)** (sprite demo only: that build does not call a chat proxy)
-
-<p>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/Manaiakalani/mascot-mate" alt="MIT license" /></a>
-  <a href="https://github.com/Manaiakalani/mascot-mate/actions/workflows/pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/Manaiakalani/mascot-mate/pages.yml?label=CI" alt="CI" /></a>
-</p>
 
 ## What
 
@@ -125,6 +138,9 @@ const mascot = await init({
 
 ### Server (env vars)
 
+<details>
+<summary><strong>Show all 12 server variables</strong></summary>
+
 | Var                  | Default        | Notes                                                                 |
 |----------------------|----------------|-----------------------------------------------------------------------|
 | `OPENAI_API_KEY`     |                | OpenAI key. Stays server-side. Required unless `XAI_API_KEY` is set. |
@@ -139,6 +155,8 @@ const mascot = await init({
 | `ALLOWED_ORIGINS`    | `*`            | Comma-separated CORS allow-list, or `*`.                             |
 | `RATE_LIMIT_RPM`     | `20`           | Requests per minute, per IP (token bucket).                          |
 | `PORT`               | `8787`         |                                                                       |
+
+</details>
 
 ### Widget (`<script>` data-attrs)
 
@@ -175,6 +193,9 @@ auto-rotation pool.
 
 ## Testing
 
+<details>
+<summary><strong>Show the test commands</strong></summary>
+
 ```bash
 cd widget
 npm test                         # unit tests (vitest)
@@ -197,6 +218,8 @@ cd server && npm test
 
 `npm test` from the repo root runs both suites. GitHub Actions runs that
 before the Pages deploy.
+
+</details>
 
 ## Why a proxy?
 
