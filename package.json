@@ -2,7 +2,10 @@
   "name": "mascot-monorepo",
   "private": true,
   "version": "0.1.0",
-  "workspaces": ["widget", "server"],
+  "workspaces": [
+    "widget",
+    "server"
+  ],
   "scripts": {
     "dev:widget": "npm run dev -w widget",
     "build:widget": "npm run build -w widget",
@@ -19,6 +22,7 @@
   },
   "overrides": {
     "brace-expansion@^1.1.7": "1.1.21",
-    "brace-expansion@^5.0.5": "5.0.12"
+    "brace-expansion@^5.0.5": "5.0.12",
+    "minimatch@11": "11.0.10"
   }
 }
