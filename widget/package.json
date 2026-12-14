@@ -17,12 +17,12 @@
     "validate-mascot": "tsx scripts/validate-mascot.ts"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.2",
+    "@playwright/test": "^1.66.0",
     "axe-core": "^4.14.1",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.2.0",
     "tsx": "^4.23.15",
     "typescript": "^5.5.4",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vitest": "^5.1.2"
   }
 }
