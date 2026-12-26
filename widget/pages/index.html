@@ -3,7 +3,62 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Mascot Mate — demo</title>
+    <title>Mascot Mate — Embeddable AI Mascot Widget Demo</title>
+    <meta
+      name="description"
+      content="Mascot Mate is an embeddable web mascot widget starring Clippy, Ninja Cat and Bob. Try the live sprite demo: drag the mascot, switch characters, and stream answers from your own OpenAI-compatible proxy."
+    />
+    <meta
+      name="keywords"
+      content="Mascot Mate, embeddable web mascot widget, Clippy widget, Ninja Cat, Microsoft Bob, AI assistant widget, chat widget, OpenAI-compatible proxy, TypeScript"
+    />
+    <meta name="author" content="Manaiakalani" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#152238" />
+    <link rel="canonical" href="https://manaiakalani.github.io/mascot-mate/" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="sitemap" type="application/xml" href="https://manaiakalani.github.io/mascot-mate/sitemap.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mascot Mate" />
+    <meta property="og:title" content="Mascot Mate — Embeddable AI Mascot Widget Demo" />
+    <meta
+      property="og:description"
+      content="A late-90s style desktop assistant for any web page. Try Clippy, Ninja Cat and Bob in the live sprite demo, then embed the widget with one script tag."
+    />
+    <meta property="og:url" content="https://manaiakalani.github.io/mascot-mate/" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:image" content="https://manaiakalani.github.io/mascot-mate/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Mascot Mate GitHub Pages demo with Clippy in the corner of the page" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mascot Mate — Embeddable AI Mascot Widget Demo" />
+    <meta name="twitter:description" content="A late-90s style desktop assistant for any web page, with Clippy, Ninja Cat and Bob." />
+    <meta name="twitter:image" content="https://manaiakalani.github.io/mascot-mate/og-image.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Mascot Mate",
+        "url": "https://manaiakalani.github.io/mascot-mate/",
+        "description": "Embeddable web mascot widget with Clippy, Ninja Cat and Bob that streams answers from an OpenAI-compatible proxy.",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any modern web browser",
+        "browserRequirements": "Requires JavaScript",
+        "inLanguage": "en",
+        "isAccessibleForFree": true,
+        "license": "https://opensource.org/licenses/MIT",
+        "author": { "@type": "Organization", "name": "Manaiakalani", "url": "https://github.com/Manaiakalani" },
+        "featureList": [
+          "Three swappable animated mascots: Clippy, Ninja Cat and Bob",
+          "Streaming answers via Server-Sent Events from a self-hosted proxy",
+          "One script tag or ESM init() embed",
+          "Drag to reposition with localStorage persistence",
+          "Accessible non-modal chat bubble with keyboard support",
+          "No telemetry, tracking or analytics"
+        ]
+      }
+    </script>
     <style>
       body { font: 14px/1.5 system-ui, -apple-system, Segoe UI, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 16px; color: #222; }
       h1 { font-size: 22px; }
@@ -16,8 +71,8 @@
     </style>
   </head>
   <body>
-    <h1>Mascot Mate — GitHub Pages demo</h1>
-    <p>Drag the mascot, switch characters, and play the greeting. This page is the sprite demo.</p>
+    <h1>Mascot Mate — embeddable mascot widget demo</h1>
+    <p>Drag the mascot, switch between Clippy, Ninja Cat, and Bob, and play the greeting. This page is the sprite demo for the embeddable web mascot widget.</p>
     <div class="controls">
       <button id="clippy">Switch to Clippy</button>
       <button id="ninjacat">Switch to Ninja Cat</button>

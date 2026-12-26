@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://manaiakalani.github.io/mascot-mate/sitemap.xml

@@ -238,6 +238,22 @@ only runtime dependency) that:
 
 Deploy it anywhere Node 20+ runs (Vercel, Fly, Render, Railway, etc.).
 
+## Tech stack
+
+- **Widget:** vanilla TypeScript built with Vite as ES module + IIFE bundles, ClippyJS-format sprite sheets, `localStorage` persistence, shadow-free CSS animations
+- **Proxy:** Node 20+ HTTP server that streams OpenAI-compatible chat completions over Server-Sent Events
+- **Testing:** Vitest unit tests for widget and server, Playwright fit-and-finish checks, axe-core accessibility audits
+- **Hosting:** GitHub Pages for the static sprite demo; the proxy deploys to any Node host
+
+## Contributing
+
+Issues and PRs are welcome, including new mascots, accessibility fixes, and proxy hardening.
+
+1. Fork the repo and create a feature branch.
+2. Run `npm install`, `npm test`, `npm run lint`, and `npm run build` from the repo root before opening a PR.
+3. Validate any new mascot assets with `npm run validate-mascot -- src/mascots/<id>` (run inside `widget/`).
+4. Keep the API key server-side and preserve the non-modal, keyboard-accessible bubble behavior.
+
 ## About me
 
 Built by [@Manaiakalani](https://github.com/Manaiakalani) over a few

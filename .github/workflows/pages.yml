@@ -52,6 +52,10 @@ jobs:
         run: |
           mkdir -p _site
           cp widget/pages/index.html _site/index.html
+          cp widget/pages/favicon.svg _site/favicon.svg
+          cp widget/pages/og-image.png _site/og-image.png
+          cp widget/pages/robots.txt _site/robots.txt
+          cp widget/pages/sitemap.xml _site/sitemap.xml
           cp widget/dist/mascot.js _site/mascot.js
           cp widget/dist/mascot.iife.js _site/mascot.iife.js
           # Sprite sheets are no longer inlined into the JS bundle (see
