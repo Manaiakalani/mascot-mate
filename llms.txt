@@ -1,0 +1,26 @@
+# mascot-mate
+
+> Embeddable web mascot widget with Clippy, Ninja Cat and Bob, streaming OpenAI-compatible answers.
+
+A tiny vanilla TypeScript widget that drops a fully animated mascot into the corner of any page. Visitors ask questions, and answers stream over Server-Sent Events from a small Node proxy that keeps the API key on the server. The widget can be added with one script tag or mounted with init(). No telemetry, no tracking, no analytics. It is an unofficial fan and homage project and is not affiliated with, endorsed by, or sponsored by Microsoft.
+
+## Docs
+
+- [README](https://github.com/Manaiakalani/mascot-mate/blob/main/README.md): quick start, embedding, server and widget configuration, adding a mascot, testing, and why the proxy exists
+- [Live demo](https://manaiakalani.github.io/mascot-mate): sprite demo of Clippy, Ninja Cat, and Bob with drag, swap, and greet; this build does not call a chat proxy
+- [Environment example](https://github.com/Manaiakalani/mascot-mate/blob/main/.env.example): proxy environment variables
+- [AGENTS.md](https://github.com/Manaiakalani/mascot-mate/blob/main/AGENTS.md): notes for coding agents working in this repo
+
+## Widget
+
+- [Widget entry](https://github.com/Manaiakalani/mascot-mate/blob/main/widget/src/index.ts): widget source, including auto-mount and the window.Mascot API
+- [Widget types](https://github.com/Manaiakalani/mascot-mate/blob/main/widget/src/types.ts): option and type definitions
+- [Mascot registry](https://github.com/Manaiakalani/mascot-mate/blob/main/widget/src/registry.ts): the available mascots
+- [Chat client](https://github.com/Manaiakalani/mascot-mate/blob/main/widget/src/chat-client.ts): streams answers from the proxy
+- [Mascot validator](https://github.com/Manaiakalani/mascot-mate/blob/main/widget/scripts/validate-mascot.ts): validates a mascot folder in the ClippyJS sprite-sheet format
+
+## Proxy
+
+- [Proxy server](https://github.com/Manaiakalani/mascot-mate/blob/main/server/src/server.ts): Node HTTP server that streams chat completions as SSE, with CORS allow-list and optional shared token
+- [Rate limit](https://github.com/Manaiakalani/mascot-mate/blob/main/server/src/rate-limit.ts): per-IP token-bucket rate limiting
+- [Upstream](https://github.com/Manaiakalani/mascot-mate/blob/main/server/src/upstream.ts): OpenAI-compatible upstream handling
