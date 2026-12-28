@@ -15,7 +15,8 @@
     <a href="#embedding-on-any-site">Embedding</a> &middot;
     <a href="#configuration">Configuration</a> &middot;
     <a href="#adding-a-mascot">Adding a mascot</a> &middot;
-    <a href="#why-a-proxy">Why a proxy</a>
+    <a href="#why-a-proxy">Why a proxy</a> &middot;
+    <a href="llms.txt">llms.txt</a>
   </p>
   <img src="docs/assets/hero.gif" alt="mascot-mate widget greeting and swapping mascots" width="800" />
 </div>
