@@ -17,8 +17,8 @@
   "devDependencies": {
     "typescript": "^5.5.4",
     "eslint": "^10.17.0",
-    "@typescript-eslint/parser": "^8.76.0",
-    "@typescript-eslint/eslint-plugin": "^8.76.0"
+    "@typescript-eslint/parser": "^8.77.0",
+    "@typescript-eslint/eslint-plugin": "^8.77.0"
   },
   "overrides": {
     "brace-expansion@^1.1.7": "1.1.21",
